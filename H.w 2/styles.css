@@ -1,0 +1,76 @@
+ 
+ 
+ 
+ .header {
+            color: rgb(29, 128, 29); /* this is the header color*/
+            padding: 20px; /* Adds padding around the header */
+             background-color: #f0f0f0; /* Light White background for better contrast */
+            text-align: center; /* added to center the header text */
+             font-size: 2em; /* Increased font size for better visibility */
+        }
+        
+.img{
+
+  width: 200px; /* Equal width */
+height: 200px; /* Equal height */
+border-radius: 50%; /* Makes it circular */
+object-fit: cover; /* Ensures image fits without distortion */
+border: 4px solid #333; /* Adds a border around the image */
+ display: block;          /* Makes the image a block element */
+margin-left: auto;       /* Auto margins center it horizontally */
+ margin-right: auto;      /* Auto margins center it horizontally */
+}
+
+h1{ 
+border: none; 
+padding: 20px;
+cursor: pointer; /* this allows the pointer to point on h1*/
+text-align: center; /* Horizontally centers text */
+color: #08db2b; /* Sets the text color to green */
+font-size: 1.5em; /* Sets the font size to 1.5em (relative to the parent element) */
+}
+h1:hover {
+background-color: dodgerblue; /* Changes background color on hover */
+}
+h2 {
+            padding-bottom: 5px;
+            margin-bottom: 15px; /* Adds space below the heading */
+             color: green; /* Sets the text color to green */
+             font-size: 1.0em; /* Sets the font size to 1.0em (relative to the parent element) */
+}
+
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4; /* White background */
+             overflow-y: visible; /* Allows vertical scrolling if content exceeds viewport height */
+        }
+ /* Container for the grid layout, I used the HTML Layout Elements and Techniques for reference */
+  .grid-container {
+       border-top:2px solid #000000; /* Adds a top border to the grid container */
+       border-left:2px solid #000000; /* Adds a left border to the grid container */
+       border-right:2px solid #000000; /* Adds a right border to the grid container */
+       border-bottom:2px solid #000000; /* Adds a bottom border to the grid container */
+       display: grid; /* CSS Grid for layout */
+        grid-template-columns: 1fr 1fr; /* 2 equal columns */
+        grid-template-rows: 1fr 1fr;    /* 2 equal rows */
+        height: 200vh; /* Full viewport height */
+    }
+
+ /* Style for each grid item */
+   .grid-item {
+        display: flex;  /* Use flexbox to center content */
+        align-items: flex-start; /* Align content to the top */
+        font-size: 1.1rem; /* font size  */
+        color: rgb(0, 0, 0); /* black text color */
+        padding-left: 2px; /* Adds some padding for better readability */
+    }
+
+    /* Different background colors for each section */
+    .item1 { background-color: #800bec; } /* */
+    .item2 { background-color: rgb(12, 190, 122); }
+    .item3 {background-color: rgb(0, 255, 200); }
+    .item4 { background-color: rgb(10, 228, 137); }
+
+    .footer{ text-align: center;}
